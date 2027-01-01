@@ -1,0 +1,1 @@
+A Neovim statusline helper that prints the current Git branch. Set `STATUSLINE_QUIET=1` to suppress output when no branch is available.
